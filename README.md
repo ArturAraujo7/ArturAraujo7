@@ -1,30 +1,60 @@
-# Olá! 👋
+[README.md](https://github.com/user-attachments/files/32868198/README.md)
+# Olá, eu sou o Artur 👋
 
-Bem-vindo(a) ao meu perfil do GitHub. Sou Artur Araújo, UI/UX Designer e estudante de Engenharia de Software, com uma sede insaciável por aprendizado e inovação.
+Fullstack Developer & Product Designer, baseado em Rio Branco, Acre 🇧🇷
 
-## Sobre Mim
+Penso o produto inteiro — não só a interface. Do wireframe ao deploy, construo aplicações completas: banco de dados, lógica de negócio e experiência de uso, tudo desenhado junto.
 
-- 👩‍💻 Atualmente estudando Engenharia de Software na Estácio.
-- 🌱 Sempre em busca de aprimorar minhas habilidades em UI/UX, FrontEnd, Figma, HTML, CSS, JavaScript, etc.
-- 🚀 Adoro colaborar em projetos de UI/UX Design & FrontEnd.
+---
 
-## Meus Projetos
+### 🚀 Sobre mim
 
+- 💻 Fullstack Developer & Product Designer
+- 🎓 Cursando Engenharia de Software (Estácio, conclusão prevista em 2026)
+- 🎨 Formação em UI/UX Design (Zero To Mastery Academy, Awari, Tim Tech)
+- 🌎 Português (nativo) · Inglês (profissional) · Espanhol (profissional)
+- 🔭 Buscando minha próxima posição como Fullstack Developer
 
-## Minhas Habilidades
+---
 
-- 💻 HTML, CSS e JavaScript: Iniciante
-- 💼 Figma: Avançado
-- 🎨 UX Research: Avançado
+### 🛠️ Stack
 
-## Contato
+**Frontend**
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
 
-- 📧 Email: arturaraujodasilva16@gmail.com
-- 🌐 LinkedIn: https://www.linkedin.com/in/artur-araujo-9426ba18b/
+**Backend & Dados**
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white)
+![tRPC](https://img.shields.io/badge/tRPC-2596BE?style=flat&logo=trpc&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat&logo=prisma&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 
-## Vamos Colaborar!
+**Deploy & Ferramentas**
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
-Se você estiver interessado em colaborar em projetos emocionantes ou apenas quiser bater um papo sobre tecnologia e inovação, sinta-se à vontade para entrar em contato. Estou sempre aberto a novas conexões e oportunidades.
-![Artur's GitHub stats](https://github-readme-stats.vercel.app/api?username=arturaraujo7&show_icons=true&theme=dark)
+---
 
-Obrigado por visitar meu perfil! 😊
+### 💼 Projetos em destaque
+
+**[Palpiteiros da Copa](#)** — Bolão de Copa do Mundo entre amigos, com sistema de pontuação automatizado. Mais de 50 usuários ativos durante o torneio, via PWA com push notifications.
+`Next.js` `Supabase` `tRPC` `PWA`
+
+**[Patrimônio](#)** — Sistema de gestão de patrimônio institucional multi-tenant, com controle de acesso por níveis, leitura de código de barras e funcionamento offline. Em uso ativo em produção.
+`Next.js` `Supabase` `Prisma` `tRPC`
+
+**[Vagas do Feirão](#)** — App de controle de vagas e veículos para feirão com múltiplos lojistas via QR code. Usado em evento real: mais de 300 veículos comercializados em 3 dias, com 15+ lojistas ativos.
+`Next.js` `Supabase` `tRPC`
+
+**[Domínio ERP](#)** — SaaS de gestão completa para construtoras (orçamento, obra, financeiro, estoque, fornecedores). Já em uso substituindo controle manual em planilhas.
+`Next.js` `Supabase` `tRPC`
+
+---
+
+### 📫 Contato
+
+[![Portfólio](https://img.shields.io/badge/Portfólio-000000?style=flat&logo=vercel&logoColor=white)](https://dev-artur.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/artur-araujo-9426ba18b/)
