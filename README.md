@@ -10,7 +10,7 @@ Penso o produto inteiro — não só a interface. Do wireframe ao deploy, constr
 ### 🚀 Sobre mim
 
 - 💻 Fullstack Developer & Product Designer
-- 🎓 Cursando Engenharia de Software (Estácio, conclusão prevista em 2026)
+- 🎓 Engenheiro de Software (Estácio, 2026)
 - 🎨 Formação em UI/UX Design (Zero To Mastery Academy, Awari, Tim Tech)
 - 🌎 Português (nativo) · Inglês (profissional) · Espanhol (profissional)
 - 🔭 Buscando minha próxima posição como Fullstack Developer
